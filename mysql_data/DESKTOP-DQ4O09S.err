@@ -1,0 +1,20 @@
+2026-05-22T06:25:16.795979Z 0 [System] [MY-013169] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe (mysqld 8.0.45) initializing of server in progress as process 15036
+2026-05-22T06:25:16.923241Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-05-22T06:25:18.077250Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-05-22T06:25:22.376679Z 6 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.
+2026-05-22T06:25:37.377867Z 0 [System] [MY-010116] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe (mysqld 8.0.45) starting as process 23280
+2026-05-22T06:25:37.439055Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-05-22T06:25:38.115659Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-05-22T06:25:40.263133Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-05-22T06:25:40.265537Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-05-22T06:25:40.355440Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2026-05-22T06:25:40.355410Z 0 [System] [MY-010931] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe: ready for connections. Version: '8.0.45'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2026-05-22T09:21:09.580074Z 0 [System] [MY-010116] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe (mysqld 8.0.45) starting as process 9592
+2026-05-22T09:21:09.759826Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-05-22T09:21:12.759352Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-05-22T09:21:13.720242Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2026-05-22T09:21:13.741949Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2026-05-22T09:21:14.004025Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-05-22T09:21:14.005050Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-05-22T09:21:14.366773Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2026-05-22T09:21:14.366598Z 0 [System] [MY-010931] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe: ready for connections. Version: '8.0.45'  socket: ''  port: 3306  MySQL Community Server - GPL.
